@@ -1,0 +1,13 @@
+{
+  "$schema": "https://nitro.margelo.com/nitro.schema.json",
+  "environment": "bare",
+  "cxxNamespace": ["nitroplaceholder"],
+  "apple": {
+    "moduleName": "NitroPlaceholder"
+  },
+  "android": {
+    "namespace": ["nitroplaceholder"],
+    "cxxLibName": "NitroPlaceholder"
+  },
+  "ignorePaths": ["**/node_modules", "**/.build", "**/.swiftpm"]
+}
