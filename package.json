@@ -1,17 +1,13 @@
 {
   "name": "nitro-placeholder",
-  "packageManager": "bun@1.4.4",
+  "packageManager": "bun@1.4.5",
   "engines": {
-    "bun": ">=1.4.4"
+    "bun": ">=1.4.5"
   },
   "workspaces": [
     "packages/*",
     "example"
   ],
-  "overrides": {
-    "nitro-core": "1.0.0-alpha.nightly.138.g43e09c161101",
-    "nitrogen": "1.0.0-alpha.nightly.138.g43e09c161101"
-  },
   "scripts": {
     "postinstall": "bun run specs",
     "rename": "bun scripts/rename.ts",
@@ -26,8 +22,8 @@
     "format:check": "bun fmt --check"
   },
   "devDependencies": {
-    "@types/bun": "^1.4.2",
-    "oxlint": "1.96.0",
-    "typescript": "7.0.2"
+    "@types/bun": "1.4.5",
+    "oxlint": "1.98.0",
+    "typescript": "7.1.2"
   }
 }

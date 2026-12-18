@@ -19,13 +19,13 @@ bun install                      # regenerates the bindings and prepares the exa
 
 <!-- /template -->
 
-Nitro module for [NitroUI](https://nitro-ui.com) apps, built with Nitro 1.0 (`nitro-core` `1.0.0-alpha.nightly.138`).
+Nitro module for [NitroUI](https://nitro-ui.com) apps, built with Nitro 1.0 (`nitro-core` `1.0.0-alpha.nightly.137`).
 
 ```sh
 bun add nitro-placeholder
 ```
 
-Requires `nitro-ui-renderer` 0.3.0 or later. Setup and API: [package README](packages/nitro-placeholder/README.md).
+Requires `nitro-ui-renderer` 0.6.1 or later. Setup and API: [package README](packages/nitro-placeholder/README.md).
 
 | Path                                                       | Contents                                                                                                                                                                                                                                               |
 | ---------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
