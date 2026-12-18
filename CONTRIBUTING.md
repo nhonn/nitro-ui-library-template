@@ -22,7 +22,7 @@ After changing `Placeholder.nitro.ts` or a type it imports, regenerate the bindi
 
 ## Checks
 
-CI runs these on every pull request. Run them before you push:
+CI runs lint and typecheck on every pull request. Run all of these before you push:
 
 ```sh
 bun run lint
@@ -38,7 +38,7 @@ bun run test:ios --device "<simulator name or UDID>"
 bun run test:android --device <adb-serial>
 ```
 
-CI builds the example and runs the harness tests on an iOS simulator and an Android emulator. Name tests that only apply to one platform `*.ios.harness.ts` or `*.android.harness.ts`.
+CI doesn't run the harness tests, so run them locally when you change native code. Name tests that only apply to one platform `*.ios.harness.ts` or `*.android.harness.ts`.
 
 ## Documentation site
 
@@ -58,11 +58,11 @@ bun run build   # static site in website/build
 
 ## Releasing
 
-Maintainers release from `main`:
+Maintainers release from `master`:
 
 1. Move the `[Unreleased]` entries in the changelog under a new version heading and update the compare links.
 2. Bump `version` in `packages/nitro-placeholder/package.json`.
-3. Tag the commit `vX.Y.Z`, then run `bun publish` in `packages/nitro-placeholder`.
+3. Tag the commit `vX.Y.Z` and push the tag. The [Release workflow](.github/workflows/release.yml) checks that the tag matches the version, runs the checks, publishes to npm with provenance (a `-beta.1`-style version goes to the `next` dist-tag), creates the GitHub Release from the changelog section, and mirrors the package to GitHub Packages as `@nhonn/nitro-placeholder`.
 
 ## License
 
