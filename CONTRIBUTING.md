@@ -16,6 +16,7 @@ bun install          # links the workspace, generates bindings and prepares the 
 | `packages/nitro-placeholder/ios`                     | The Swift implementation.                                     |
 | `packages/nitro-placeholder/android/src/main/java/…` | The Kotlin implementation.                                    |
 | `example`                                            | A NitroUI app that calls the API, and the native tests.       |
+| `website`                                            | The documentation site.                                       |
 
 After changing `Placeholder.nitro.ts` or a type it imports, regenerate the bindings with `bun run specs`. Never edit `nitrogen/generated`.
 
@@ -39,11 +40,21 @@ bun run test:android --device <adb-serial>
 
 CI builds the example and runs the harness tests on an iOS simulator and an Android emulator. Name tests that only apply to one platform `*.ios.harness.ts` or `*.android.harness.ts`.
 
+## Documentation site
+
+```sh
+cd website
+bun install
+bun run start   # dev server with hot reload
+bun run build   # static site in website/build
+```
+
 ## Pull requests
 
 - Keep the Swift and Kotlin implementations in step. If a behaviour differs between platforms, document it in the package README.
 - Add an entry under `## [Unreleased]` in [`packages/nitro-placeholder/CHANGELOG.md`](packages/nitro-placeholder/CHANGELOG.md) for user-visible changes.
 - Add or update harness tests for native behaviour.
+- Update the docs in `website/docs` when the API changes.
 
 ## Releasing
 

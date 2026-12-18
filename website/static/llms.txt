@@ -1,0 +1,24 @@
+# nitro-placeholder
+
+> Nitro module for NitroUI apps on iOS and Android, implemented in Swift and Kotlin as a Nitro 1.0 module. Install with `bun add nitro-placeholder`. MIT licensed.
+
+Key facts:
+- Package: `nitro-placeholder` on npm. Peer dependency: `nitro-ui-renderer` 0.6.1 or newer.
+- API: the `Placeholder` HybridObject, with `add(a, b)` and `greet(name)`.
+- Not a React Native library: it targets NitroUI and does not depend on `react-native`.
+
+## Getting started
+
+- [Overview](https://nitro-placeholder.otterspark.xyz/docs): what the package does and its requirements
+- [Installation](https://nitro-placeholder.otterspark.xyz/docs/getting-started/installation): install and nitro-core overrides
+- [Quick start](https://nitro-placeholder.otterspark.xyz/docs/getting-started/quick-start): call the API from a NitroUI app
+
+## API reference
+
+- [Placeholder](https://nitro-placeholder.otterspark.xyz/docs/api/nitro-placeholder)
+
+## Optional
+
+- [Example app](https://nitro-placeholder.otterspark.xyz/docs/resources/example-app)
+- [Changelog](https://nitro-placeholder.otterspark.xyz/docs/resources/changelog)
+- [Source on GitHub](https://github.com/nhonn/nitro-placeholder)

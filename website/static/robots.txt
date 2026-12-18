@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nitro-placeholder.otterspark.xyz/sitemap.xml
