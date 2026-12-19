@@ -9,7 +9,8 @@ if (!/^[a-z][a-z0-9]*(-[a-z0-9]+)+$/.test(name) || name === 'nitro-placeholder')
   process.exit(1)
 }
 
-const pascal = (words: string[]) => words.map((w) => w[0]!.toUpperCase() + w.slice(1)).join('')
+const pascal = (words: string[]) =>
+  words.map((w) => w.charAt(0).toUpperCase() + w.slice(1)).join('')
 const words = name.split('-')
 const objectWords = words[0] === 'nitro' && words.length > 1 ? words.slice(1) : words
 // Longest tokens first: `nitro-placeholder` and `NitroPlaceholder` contain the shorter ones.

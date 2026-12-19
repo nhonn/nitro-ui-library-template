@@ -2,3 +2,15 @@
 printWidth = 100
 semi = false
 singleQuote = true
+
+[lint]
+maxWarnings = 0
+ignorePatterns = ["**/nitrogen/generated/**", "**/.nitro/**", "**/.build/**"]
+
+[lint.categories]
+correctness = "error"
+suspicious = "error"
+
+[lint.rules]
+"no-unused-vars" = "off"
+"react/react-in-jsx-scope" = "off"

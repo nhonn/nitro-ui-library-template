@@ -6,7 +6,7 @@
     "build": "docusaurus build",
     "serve": "docusaurus serve",
     "clear": "docusaurus clear",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "bun check"
   },
   "dependencies": {
     "@docusaurus/core": "3.10.2",
@@ -38,6 +38,6 @@
     ]
   },
   "engines": {
-    "node": ">=20.0"
+    "bun": ">=1.5.0"
   }
 }
