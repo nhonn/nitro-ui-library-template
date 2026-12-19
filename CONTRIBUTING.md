@@ -45,8 +45,8 @@ CI doesn't run the harness tests, so run them locally when you change native cod
 ```sh
 cd website
 bun install
-bun run start   # dev server with hot reload
-bun run build   # static site in website/build
+bun run dev     # dev server with hot reload
+bun run build   # static site in website/dist
 ```
 
 ## Pull requests
@@ -54,7 +54,7 @@ bun run build   # static site in website/build
 - Keep the Swift and Kotlin implementations in step. If a behaviour differs between platforms, document it in the package README.
 - Add an entry under `## [Unreleased]` in [`packages/nitro-placeholder/CHANGELOG.md`](packages/nitro-placeholder/CHANGELOG.md) for user-visible changes.
 - Add or update harness tests for native behaviour.
-- Update the docs in `website/docs` when the API changes.
+- Update the docs in `website/src/content/docs` when the API changes.
 
 ## Releasing
 

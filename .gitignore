@@ -16,8 +16,6 @@ DerivedData/
 **/.kotlin/
 **/.cxx/
 packages/*/android/build/
-website/build/
-website/.docusaurus/
 coverage/
 *.log
 
