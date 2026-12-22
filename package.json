@@ -9,7 +9,7 @@
     "example"
   ],
   "scripts": {
-    "postinstall": "bun run specs",
+    "postinstall": "git config core.hooksPath .githooks || true; bun run specs",
     "rename": "bun scripts/rename.ts",
     "specs": "bun run --cwd packages/nitro-placeholder specs",
     "typecheck": "bun run --cwd packages/nitro-placeholder typecheck && bun run --cwd example typecheck",
